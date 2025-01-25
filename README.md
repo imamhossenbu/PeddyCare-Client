@@ -1,3 +1,4 @@
+
 # Pet Adoption Platform - Client Side
 
 Welcome to the **Pet Adoption Platform**, a web application that connects individuals with pets in need of loving homes. This platform allows users to browse, adopt, and contribute to pet adoption campaigns, making it easier to find the perfect pet companion.
@@ -34,7 +35,6 @@ The goal of this project is to leverage technology to create a user-friendly and
   - Assign admin roles
 - **UI/UX Enhancements:**
   - Fully responsive design
-  - Dark/light mode toggle
   - Skeleton loaders for smooth UX
 
 ## 🛠 Technologies Used
@@ -44,7 +44,6 @@ The goal of this project is to leverage technology to create a user-friendly and
 - **React.js** - Core library for building the UI
 - **React Router** - Client-side routing
 - **Tailwind CSS** - Styling framework
-- **Shadcn-ui** - Component library for UI elements
 - **TanStack Query** - Data fetching and caching
 - **Firebase Authentication** - User authentication
 - **React Hook Form** - Form handling
@@ -61,85 +60,18 @@ Ensure you have the following installed:
 
 - Node.js (v16+)
 - npm or yarn
+## 🔐 Security Measures:
+- Environment variables are used to secure sensitive data such as Firebase and MongoDB credentials.
+- JWT tokens are used for authentication and authorization.
+- Firebase domain authorization for deployment security.
+## 📄 Additional Information
+### Admin Credentials:
 
-### Steps to Run the Project
+- Email: imam30@gmail.com
+- Password: Im@m@l@m12
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/yourusername/pet-adoption-client.git
-Navigate to the project directory:
-bash
-Copy
-Edit
-cd pet-adoption-client
-Install dependencies:
-bash
-Copy
-Edit
-npm install
-Create a .env file in the root directory and add your Firebase and API configurations:
-plaintext
-Copy
-Edit
-REACT_APP_FIREBASE_API_KEY=your_api_key
-REACT_APP_FIREBASE_AUTH_DOMAIN=your_auth_domain
-REACT_APP_FIREBASE_PROJECT_ID=your_project_id
-REACT_APP_FIREBASE_STORAGE_BUCKET=your_storage_bucket
-REACT_APP_FIREBASE_MESSAGING_SENDER_ID=your_sender_id
-REACT_APP_FIREBASE_APP_ID=your_app_id
-Start the development server:
-bash
-Copy
-Edit
-npm run dev
-Open the app in your browser at http://localhost:5173
-📂 Project Structure
-lua
-Copy
-Edit
-pet-adoption-client
-│-- public
-│-- src
-│   │-- components
-│   │-- pages
-│   │-- context
-│   │-- hooks
-│   │-- services
-│   │-- styles
-│   └-- utils
-│-- .env
-│-- package.json
-│-- README.md
-🔐 Security Measures
-Environment variables are used to secure sensitive data such as Firebase and MongoDB credentials.
-JWT tokens are used for authentication and authorization.
-Firebase domain authorization for deployment security.
-🚀 Deployment
-The project is deployed on Firebase Hosting. Ensure to:
 
-Run the build command:
-bash
-Copy
-Edit
-npm run build
-Deploy to Firebase:
-bash
-Copy
-Edit
-firebase deploy
-📜 Meaningful Commits
-Ensure at least 20 meaningful commits with descriptive messages following conventional commit style.
-Example commit message:
-feat: add pet adoption form with validation
-📄 Additional Information
-Admin Credentials:
 
-Email: imam30@gmail.com
-Password: Im@m@l@m12
-Links:
 
-Client Side Repository
-Server Side Repository
-🙏 Acknowledgements
-Thanks to all contributors who made this project possible. Special thanks to the open-source community for providing valuable tools and resources.
+
 
